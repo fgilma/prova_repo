@@ -24,3 +24,9 @@ Aquest és el meu primer repositori per aprendre Git i GitHub.
 
 \- A pujar codi a GitHub
 
+
+
+\## Nova funcionalitat
+
+Estic treballant en una nova funcionalitat!
+
