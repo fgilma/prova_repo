@@ -1,0 +1,4 @@
+# Arxius a ignorar
+*.log
+*.tmp
+.DS_Store
